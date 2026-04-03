@@ -1,0 +1,9 @@
+Video URL:
+https://lfasunfarsw.github.io/player/?list=https://raw.githubusercontent.com/lfasunfarsw/c6c66fa7566eaa59/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://lfasunfarsw.github.io/player/?list=https://raw.githubusercontent.com/lfasunfarsw/c6c66fa7566eaa59/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Signs & Songs@EMBER): https://user-images.lasyhost.tech/subtitles/4389a533a1963f2662a16779659b1173.ass
+  - eng (Dialogue@Asakura): https://user-images.lasyhost.tech/subtitles/7ba13f18e3acc2b471fec6079712885a.ass
